@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="55%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="spark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+  <circle cx="86" cy="86" r="80" fill="url(#glow)"/>
+  <path fill="url(#spark)" d="M128 48 C 133 92, 164 123, 208 128 C 164 133, 133 164, 128 208 C 123 164, 92 133, 48 128 C 92 123, 123 92, 128 48 Z"/>
+  <path fill="#ffffff" opacity="0.75" d="M198 56 C 199.6 70, 207 77.4, 221 79 C 207 80.6, 199.6 88, 198 102 C 196.4 88, 189 80.6, 175 79 C 189 77.4, 196.4 70, 198 56 Z"/>
+  <path fill="#ffffff" opacity="0.55" d="M62 196 C 63 204, 67.5 208.5, 75.5 209.5 C 67.5 210.5, 63 215, 62 223 C 61 215, 56.5 210.5, 48.5 209.5 C 56.5 208.5, 61 204, 62 196 Z"/>
+</svg>
